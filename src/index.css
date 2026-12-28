@@ -1,0 +1,1012 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #101114;
+  color: #ffffff;
+}
+
+.headerContainer {
+  width: 100%;
+  background-color: #101114;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #25252b;
+  text-transform: uppercase;
+  letter-spacing: 3;
+}
+
+.navbarContainer {
+  max-width: 1200px;
+  height: 85px;
+  margin: auto;
+  padding: 0 25px;
+
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.myName {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.myName span {
+  color: #9333ea;
+}
+
+.myLinks {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.myLinks a {
+  color: #b8b8c2;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.myLinks a:hover,
+.myLinks a.active {
+  color: #a855f7;
+}
+
+.myButton {
+  background-color: #9333ea;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.myButton span {
+  margin-left: 5px;
+}
+
+.myButton:hover {
+  background-color: #7e22ce;
+  transform: translateY(-2px);
+}
+
+.tekiHeroSection {
+  max-width: 1400px;
+  min-height: calc(100vh - 85px);
+  margin: 0 auto;
+  padding: 70px 70px 35px;
+}
+
+.tekiHeroContainer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.tekiHeroContent {
+  width: 600px;
+  z-index: 2;
+  padding-left: 2rem;
+}
+
+.tekiHeroGreeting {
+  color: #a855f7;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.tekiHeroContent h1 {
+  color: #ffffff;
+  font-size: 68px;
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.tekiHeroContent h1 span {
+  display: block;
+  color: #a855f7;
+  margin-bottom: 20px;
+}
+
+.tekiHeroDescription {
+  color: #a1a1aa;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 450px;
+  margin-bottom: 40px;
+}
+
+.tekiHeroBtns {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: start;
+}
+
+.tekiHireMeBtn {
+  background: #9333ea;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tekiCVBtn {
+  padding: 14px 25px;
+
+  background: #9333ea;
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tekiHireMeBtn:hover {
+  background: #7e22ce;
+  transform: translateY(-3px);
+}
+
+.tekiCVBtn:hover {
+  background: #7e22ce;
+  transform: translateY(-3px);
+}
+
+.tekiHeroImage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 450px;
+}
+
+.tekiHeroImage img {
+  height: 450px;
+  width: auto;
+  object-fit: contain;
+}
+
+.tekiAboutSection {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 70px;
+}
+
+.tekiAboutHeading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.tekiAboutHeading p {
+  color: #a855f7;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.tekiAboutHeading h2 {
+  color: #ffffff;
+  font-size: 45px;
+  font-weight: 800;
+}
+
+.tekiAboutHeading h2 span {
+  color: #a855f7;
+}
+.tekiAboutContent {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tekiAboutContent h3 {
+  color: #ffffff;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.tekiAboutContent h4 {
+  color: #a855f7;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.tekiAboutContent p {
+  color: #a1a1aa;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.tekiSkillsSection {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 70px;
+  background-color: #151a1f;
+}
+
+.tekiSkillsHeading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.tekiSkillsHeading p.firstChild {
+  color: #a855f7;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.tekiSkillsHeading h2 {
+  color: #f4f6f7;
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.tekiSkillsHeading h2 span {
+  color: #a855f7;
+}
+
+.tekiSkillsIntro {
+  color: #a0a0aa;
+  font-size: 15px;
+}
+
+.tekiSkillsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.tekiSkillsCard {
+  background-color: #1b1b22;
+  border: 1px solid #303039;
+  border-radius: 12px;
+  padding: 35px;
+}
+
+.tekiSkillsCard h3 {
+  color: #f4f6f7;
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.tekiSkillsList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tekiSkillItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 18px;
+  background-color: #151a1f;
+  border: 1px solid #303039;
+  border-radius: 8px;
+  color: #d0d0d8;
+  font-size: 14px;
+}
+
+.tekiSkillItem span.lastChild {
+  color: #a855f7;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.tekiSkillItem:hover {
+  border-color: #a855f7;
+  transform: translateY(-3px);
+  transition: 0.3s ease;
+}
+
+.tekiProjectsSection {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 70px;
+  background-color: #151a1f;
+}
+
+.tekiProjectsHeading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.tekiProjectsHeading p.firstChild {
+  color: #a855f7;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.tekiProjectsHeading h2 {
+  color: #f4f6f7;
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.tekiProjectsHeading h2 span {
+  color: #a855f7;
+}
+
+.tekiProjectsHeading p.lastChild {
+  color: #a0a0aa;
+  font-size: 15px;
+}
+
+.tekiProjectsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+}
+
+.tekiProjectCard {
+  background-color: #1b1b22;
+  border: 1px solid #303039;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.tekiProjectCard:hover {
+  transform: translateY(-8px);
+  border-color: #a855f7;
+}
+
+.tekiProjectImage {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+  background-color: #252530;
+}
+
+.tekiProjectImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s;
+}
+
+.tekiProjectCard:hover .tekiProjectImage img {
+  transform: scale(1.05);
+}
+
+.tekiProjectStatus {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #a855f7;
+  color: white;
+  font-size: 11px;
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+
+.tekiProjectContent {
+  padding: 25px;
+}
+
+.tekiProjectCategory {
+  color: #a855f7;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.tekiProjectContent h3 {
+  color: #f4f6f7;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.tekiProjectContent p.tekiNotProjectCategory {
+  color: #a0a0aa;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 95px;
+}
+
+.tekiProjectTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0;
+}
+
+.tekiProjectTags span {
+  color: #c9a5f5;
+  background-color: #292034;
+  border: 1px solid #49315f;
+  padding: 7px 10px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.tekiProjectLink {
+  display: flex;
+  padding-top: 18px;
+  border-top: 1px solid #303039;
+}
+
+.tekiProjectLink a {
+  color: #f4f6f7;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.tekiProjectLink a:hover {
+  color: #a855f7;
+}
+
+.tekiContactSection {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 70px;
+  background-color: #151a1f;
+}
+
+.tekiContactHeading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tekiContactHeading p.firstChild {
+  color: #a855f7;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.tekiContactHeading h2 {
+  color: #f4f6f7;
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.tekiContactHeading h2 span {
+  color: #a855f7;
+}
+
+.tekiContactHeading p.lastChild {
+  color: #a0a0aa;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.tekiContactContainer {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.tekiContactInfo h3 {
+  color: #f4f6f7;
+  font-size: 27px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.tekiContactDescription {
+  color: #a0a0aa;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.tekiContactDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.tekiContactItem {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.tekiContactIcon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #a855f7;
+  background-color: #292034;
+  border: 1px solid #49315f;
+  border-radius: 10px;
+  font-size: 22px;
+}
+
+.tekiContactItem h4 {
+  color: #f4f6f7;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.tekiContactItem p,
+.tekiContactItem a {
+  color: #a0a0aa;
+  font-size: 14px;
+}
+
+.tekiContactItem a:hover {
+  color: #a855f7;
+}
+
+/* Social Links */
+.tekiContactSocials {
+  margin-top: 40px;
+}
+
+.tekiContactSocials h4 {
+  color: #f4f6f7;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.tekiContactSocialLinks {
+  display: flex;
+  gap: 12px;
+}
+
+.tekiContactSocialLinks a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d0d0d8;
+  background-color: #1b1b22;
+  border: 1px solid #303039;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tekiContactSocialLinks a:hover {
+  color: #ffffff;
+  background-color: #a855f7;
+  border-color: #a855f7;
+  transform: translateY(-3px);
+}
+
+.tekiContactFormContainer {
+  padding: 35px;
+  background-color: #1b1b22;
+  border: 1px solid #303039;
+  border-radius: 12px;
+}
+
+.tekiContactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.tekiContactFormRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.tekiContactInputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tekiContactInputGroup label {
+  color: #f4f6f7;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tekiContactInputGroup input,
+.tekiContactInputGroup textarea {
+  width: 100%;
+  padding: 15px;
+  color: #f4f6f7;
+  background-color: #151a1f;
+  border: 1px solid #303039;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.tekiContactInputGroup input:focus,
+.tekiContactInputGroup textarea:focus {
+  border-color: #a855f7;
+}
+
+.tekiContactInputGroup input::placeholder,
+.tekiContactInputGroup textarea::placeholder {
+  color: #777782;
+}
+
+.tekiContactInputGroup textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.tekiContactSubmit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 25px;
+  color: #ffffff;
+  background-color: #a855f7;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.tekiContactSubmit:hover {
+  background-color: #9333ea;
+  transform: translateY(-3px);
+}
+
+.tekiFooter {
+  background-color: #101419;
+  border-top: 1px solid #303039;
+  padding: 65px 70px 25px;
+}
+
+.tekiFooterContainer {
+  max-width: 1260px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 45px;
+}
+
+.tekiFooterLogo {
+  color: #f4f6f7;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.tekiFooterLogo span {
+  color: #a855f7;
+}
+
+.tekiFooterBrand p {
+  max-width: 300px;
+  color: #a0a0aa;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.tekiFooterLinks,
+.tekiFooterSocials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.tekiFooterLinks h3,
+.tekiFooterSocials h3 {
+  color: #f4f6f7;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.tekiFooterLinks a,
+.tekiFooterSocials a {
+  color: #a0a0aa;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.tekifooter-links a:hover,
+.tekiFooterSocials a:hover {
+  color: #a855f7;
+  transform: translateX(4px);
+}
+
+.tekiFooterBottom {
+  max-width: 1260px;
+  margin: auto;
+  padding-top: 25px;
+  border-top: 1px solid #303039;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.tekiFooterBottom p {
+  color: #777782;
+  font-size: 13px;
+}
+
+.tekiFooterBack {
+  color: #a855f7;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.tekiFooterBack:hover {
+  color: #c084fc;
+}
+
+
+
+@media (max-width: 1024px) {
+  .navbarContainer {
+    height: auto;
+    min-height: 75px;
+    flex-wrap: wrap;
+    padding: 20px 30px;
+    gap: 20px;
+  }
+
+  .myLinks {
+    gap: 20px;
+  }
+
+  .tekiHeroSection {
+    padding: 60px 40px 40px;
+  }
+
+  .tekiHeroContainer {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .tekiHeroContent {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .tekiHeroContent h1 {
+    font-size: 55px;
+  }
+
+  .tekiHeroDescription {
+    max-width: 100%;
+  }
+
+  .tekiHeroImage {
+    height: 400px;
+  }
+
+  .tekiHeroImage img {
+    max-width: 100%;
+    height: 400px;
+  }
+
+  .tekiAboutSection,
+  .tekiSkillsSection,
+  .tekiProjectsSection,
+  .tekiContactSection {
+    padding: 80px 40px;
+  }
+
+  .tekiSkillsContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .tekiProjectsContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tekiContactContainer {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .tekiContactFormContainer {
+    padding: 25px;
+  }
+
+  .tekiFooter {
+    padding: 55px 40px 25px;
+  }
+
+  .tekiFooterContainer {
+    gap: 35px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .navbarContainer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .myName {
+    font-size: 24px;
+  }
+
+  .myLinks {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+  }
+
+  .myLinks a {
+    font-size: 13px;
+  }
+
+  .myButton {
+    padding: 10px 18px;
+  }
+
+  .tekiHeroSection {
+    min-height: auto;
+    padding: 50px 30px;
+  }
+
+  .tekiHeroContainer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .tekiHeroContent {
+    order: 2;
+  }
+
+  .tekiHeroImage {
+    order: 1;
+    height: 350px;
+  }
+
+  .tekiHeroImage img {
+    height: 350px;
+    max-width: 100%;
+  }
+
+  .tekiHeroGreeting {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+
+  .tekiHeroContent h1 {
+    font-size: 48px;
+  }
+
+  .tekiHeroDescription {
+    font-size: 14px;
+    margin: 0 auto 30px;
+  }
+
+  .tekiHeroBtns {
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .tekiHireMeBtn,
+  .tekiCVBtn {
+    padding: 13px 22px;
+  }
+
+  .tekiAboutSection,
+  .tekiSkillsSection,
+  .tekiProjectsSection,
+  .tekiContactSection {
+    padding: 70px 30px;
+  }
+
+  .tekiAboutHeading {
+    margin-bottom: 40px;
+  }
+
+  .tekiAboutHeading p {
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .tekiAboutHeading h2,
+  .tekiSkillsHeading h2,
+  .tekiProjectsHeading h2,
+  .tekiContactHeading h2 {
+    font-size: 36px;
+  }
+
+  .tekiAboutContent h3 {
+    font-size: 25px;
+  }
+
+  .tekiAboutContent h4 {
+    font-size: 18px;
+  }
+
+  .tekiAboutContent p {
+    font-size: 14px;
+  }
+
+  .tekiSkillsCard {
+    padding: 25px;
+  }
+
+  .tekiProjectsContainer {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin: auto;
+  }
+
+  .tekiProjectImage {
+    height: 250px;
+  }
+
+  .tekiContactContainer {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .tekiContactInfo h3 {
+    font-size: 24px;
+  }
+
+  .tekiContactFormRow {
+    grid-template-columns: 1fr;
+  }
+
+  .tekiFooterContainer {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .tekiFooterBrand {
+    grid-column: 1 / -1;
+  }
+
+  .tekiFooterBottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
